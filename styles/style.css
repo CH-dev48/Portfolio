@@ -159,3 +159,21 @@ body {
   color: var(--cor-fundo);
   font-weight: 600;
 }
+
+@media (max-width: 800px){
+  .apresentacao{
+    flex-direction: column-reverse;/* Coloca a imagem embaixo do texto */
+    padding: 5%;
+  }
+  .apresentacao__conteudo{
+    width:auto;/*Oculpa toda a larguda disponível ou pode usar o max-width:100%. */
+
+  }
+  .cabecalho{
+    padding: 5%; /* Reduz o padding para telas menores */
+  }
+  .cabecalho__menu{
+    justify-content: center; /* Centraliza o menu na página */
+  }
+  
+}
